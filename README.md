@@ -16,7 +16,7 @@ Fashion-MNIST 28×28, z_dim = 32, β = 0.5, MLP-GAN с label smoothing 0.1, ак
     pip install -r requirements.txt
     jupyter nbconvert --to notebook --execute lab6_4_Nurgaleeva.ipynb
 
-Датасет скачивается автоматически в data/ (в репозиторий не попадает). torchmetrics и torch-fidelity входят в requirements по методичке; ноутбук считает KID на признаках собственного CNN и их не использует. Версии: seed 42, torch 2.14.0, torchvision 0.29.0, numpy 2.5.3, matplotlib 3.11.2. Если запускали в Colab, фактические версии записаны в results/report.json.
+Датасет скачивается автоматически в data/ (в репозиторий не попадает). torchmetrics и torch-fidelity входят в requirements по методичке; ноутбук считает KID на признаках собственного CNN и их не использует. Версии: seed 42, torch 2.14.0, torchvision 0.29.0, numpy 2.5.3, matplotlib 3.11.2. 
 
 ## Структура
 
